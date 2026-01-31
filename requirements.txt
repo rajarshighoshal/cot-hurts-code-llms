@@ -1,0 +1,22 @@
+torch==2.1.2 --index-url https://download.pytorch.org/whl/cu121
+torchvision==0.16.2 --index-url https://download.pytorch.org/whl/cu121
+torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cu121
+
+transformers==4.35.2
+accelerate==0.25.0
+bitsandbytes>=0.41.3
+datasets
+huggingface_hub
+
+transformer-lens==1.14.0
+jaxtyping
+einops
+typeguard<3.0
+numpy<2.0
+pandas
+scikit-learn
+plotly
+kaleido
+evalplus
+vllm
+fire

@@ -1,0 +1,374 @@
+problem_id,task_id,initial_score,final_score,score_delta,num_candidates,evolved_passed,direct_passed,best_prompt_preview
+0,HumanEval/0,0.9610427618026733,0.9610427618026733,0.0,11,False,False,"from typing import List
+
+
+def has_close_elements(numbers: List[float], threshold: float) -> bool:
+    """""" Check if in given list of numbers, are any two numbers closer to each other than
+    given thr"
+1,HumanEval/1,0.05857902392745018,0.05857902392745018,0.0,11,False,False,"from typing import List
+
+
+def separate_paren_groups(paren_string: str) -> List[str]:
+    """""" Input to this function is a string containing multiple groups of nested parentheses. Your goal is to
+    se"
+2,HumanEval/2,0.9446372985839844,0.9446372985839844,0.0,11,False,False,"
+
+def truncate_number(number: float) -> float:
+    """""" Given a positive floating point number, it can be decomposed into
+    and integer part (largest integer smaller than given number) and decimals
+ "
+3,HumanEval/3,0.864997148513794,0.864997148513794,0.0,11,False,False,"from typing import List
+
+
+def below_zero(operations: List[int]) -> bool:
+    """""" You're given a list of deposit and withdrawal operations on a bank account that starts with
+    zero balance. Your task"
+4,HumanEval/4,0.10181810706853867,0.10181810706853867,0.0,11,False,False,"from typing import List
+
+
+def mean_absolute_deviation(numbers: List[float]) -> float:
+    """""" For a given list of input numbers, calculate Mean Absolute Deviation
+    around the mean of this dataset.
+"
+5,HumanEval/5,0.6254164576530457,0.6254164576530457,0.0,11,False,False,"from typing import List
+
+
+def intersperse(numbers: List[int], delimeter: int) -> List[int]:
+    """""" Insert a number 'delimeter' between every two consecutive elements of input list `numbers'
+    >>> i"
+6,HumanEval/6,0.06237498298287392,0.06237498298287392,0.0,11,False,False,"from typing import List
+
+
+def parse_nested_parens(paren_string: str) -> List[int]:
+    """""" Input to this function is a string represented multiple groups for nested parentheses separated by spaces.
+  "
+7,HumanEval/7,0.9126876592636108,0.9126876592636108,0.0,11,False,False,"from typing import List
+
+
+def filter_by_substring(strings: List[str], substring: str) -> List[str]:
+    """""" Filter an input list of strings only for ones that contain given substring
+    >>> filter_by"
+8,HumanEval/8,0.2610667943954468,0.2610667943954468,0.0,11,False,False,"from typing import List, Tuple
+
+
+def sum_product(numbers: List[int]) -> Tuple[int, int]:
+    """""" For a given list of integers, return a tuple consisting of a sum and a product of all the integers in a"
+9,HumanEval/9,0.15775568783283234,0.15775568783283234,0.0,11,False,False,"from typing import List, Tuple
+
+
+def rolling_max(numbers: List[int]) -> List[int]:
+    """""" From a given list of integers, generate a list of rolling maximum element found until given moment
+    in the"
+10,HumanEval/10,0.15145882964134216,0.15145882964134216,0.0,11,False,False,"
+
+def is_palindrome(string: str) -> bool:
+    """""" Test if given string is a palindrome """"""
+    return string == string[::-1]
+
+
+def make_palindrome(string: str) -> str:
+    """""" Find the shortest palind"
+11,HumanEval/11,0.9269217848777771,0.9269217848777771,0.0,11,False,False,"from typing import List
+
+
+def string_xor(a: str, b: str) -> str:
+    """""" Input are two strings a and b consisting only of 1s and 0s.
+    Perform binary XOR on these inputs and return result also as a "
+12,HumanEval/12,0.7077834010124207,0.7077834010124207,0.0,11,False,False,"from typing import List, Optional
+
+
+def longest(strings: List[str]) -> Optional[str]:
+    """""" Out of list of strings, return the longest one. Return the first one in case of multiple
+    strings of th"
+13,HumanEval/13,0.915948212146759,0.915948212146759,0.0,11,False,False,"
+
+def greatest_common_divisor(a: int, b: int) -> int:
+    """""" Return a greatest common divisor of two integers a and b
+    >>> greatest_common_divisor(3, 5)
+    1
+    >>> greatest_common_divisor(25, 1"
+14,HumanEval/14,0.351321280002594,0.351321280002594,0.0,11,False,False,"from typing import List
+
+
+def all_prefixes(string: str) -> List[str]:
+    """""" Return list of all prefixes from shortest to longest of the input string
+    >>> all_prefixes('abc')
+    ['a', 'ab', 'abc'"
+15,HumanEval/15,0.9461329579353333,0.9461329579353333,0.0,11,False,False,"
+
+def string_sequence(n: int) -> str:
+    """""" Return a string containing space-delimited numbers starting from 0 upto n inclusive.
+    >>> string_sequence(0)
+    '0'
+    >>> string_sequence(5)
+    '0 "
+16,HumanEval/16,0.637615442276001,0.637615442276001,0.0,11,False,False,"
+
+def count_distinct_characters(string: str) -> int:
+    """""" Given a string, find out how many distinct characters (regardless of case) does it consist of
+    >>> count_distinct_characters('xyzXYZ')
+ "
+17,HumanEval/17,0.03392224758863449,0.03392224758863449,0.0,11,False,False,"from typing import List
+
+
+def parse_music(music_string: str) -> List[int]:
+    """""" Input to this function is a string representing musical notes in a special ASCII format.
+    Your task is to parse th"
+18,HumanEval/18,0.7342644333839417,0.7342644333839417,0.0,11,False,False,"
+
+def how_many_times(string: str, substring: str) -> int:
+    """""" Find how many times a given substring can be found in the original string. Count overlaping cases.
+    >>> how_many_times('', 'a')
+   "
+19,HumanEval/19,0.10902786254882812,0.10902786254882812,0.0,11,False,False,"from typing import List
+
+
+def sort_numbers(numbers: str) -> str:
+    """""" Input is a space-delimited string of numberals from 'zero' to 'nine'.
+    Valid choices are 'zero', 'one', 'two', 'three', 'fou"
+20,HumanEval/20,0.13858655095100403,0.13858655095100403,0.0,11,False,False,"from typing import List, Tuple
+
+
+def find_closest_elements(numbers: List[float]) -> Tuple[float, float]:
+    """""" From a supplied list of numbers (of length at least two) select and return two that are"
+21,HumanEval/21,0.5642685890197754,0.5642685890197754,0.0,11,False,False,"from typing import List
+
+
+def rescale_to_unit(numbers: List[float]) -> List[float]:
+    """""" Given list of numbers (of at least two elements), apply a linear transform to that list,
+    such that the s"
+22,HumanEval/22,0.9604414701461792,0.9604414701461792,0.0,11,False,False,"from typing import List, Any
+
+
+def filter_integers(values: List[Any]) -> List[int]:
+    """""" Filter given list of any python values only for integers
+    >>> filter_integers(['a', 3.14, 5])
+    [5]
+   "
+23,HumanEval/23,0.9901922941207886,0.9901922941207886,0.0,11,False,False,"
+
+def strlen(string: str) -> int:
+    """""" Return length of given string
+    >>> strlen('')
+    0
+    >>> strlen('abc')
+    3
+    """"""
+"
+24,HumanEval/24,0.1960824728012085,0.1960824728012085,0.0,11,False,False,"
+
+def largest_divisor(n: int) -> int:
+    """""" For a given number n, find the largest number that divides n evenly, smaller than n
+    >>> largest_divisor(15)
+    5
+    """"""
+"
+25,HumanEval/25,0.7374721169471741,0.7374721169471741,0.0,11,False,False,"from typing import List
+
+
+def factorize(n: int) -> List[int]:
+    """""" Return list of prime factors of given integer in the order from smallest to largest.
+    Each of the factors should be listed numb"
+26,HumanEval/26,0.2643565535545349,0.2643565535545349,0.0,11,False,False,"from typing import List
+
+
+def remove_duplicates(numbers: List[int]) -> List[int]:
+    """""" From a list of integers, remove all elements that occur more than once.
+    Keep order of elements left the sa"
+27,HumanEval/27,0.9469907879829407,0.9469907879829407,0.0,11,False,False,"
+
+def flip_case(string: str) -> str:
+    """""" For a given string, flip lowercase characters to uppercase and uppercase to lowercase.
+    >>> flip_case('Hello')
+    'hELLO'
+    """"""
+"
+28,HumanEval/28,0.9669662117958069,0.9669662117958069,0.0,11,False,False,"from typing import List
+
+
+def concatenate(strings: List[str]) -> str:
+    """""" Concatenate list of strings into a single string
+    >>> concatenate([])
+    ''
+    >>> concatenate(['a', 'b', 'c'])
+    '"
+29,HumanEval/29,0.9565896391868591,0.9565896391868591,0.0,11,False,False,"from typing import List
+
+
+def filter_by_prefix(strings: List[str], prefix: str) -> List[str]:
+    """""" Filter an input list of strings only for ones that start with a given prefix.
+    >>> filter_by_pr"
+30,HumanEval/30,0.9645160436630249,0.9645160436630249,0.0,11,False,False,"
+
+def get_positive(l: list):
+    """"""Return only positive numbers in the list.
+    >>> get_positive([-1, 2, -4, 5, 6])
+    [2, 5, 6]
+    >>> get_positive([5, 3, -5, 2, -3, 3, 9, 0, 123, 1, -10])
+    [5"
+31,HumanEval/31,0.9718953967094421,0.9718953967094421,0.0,11,False,False,"
+
+def is_prime(n):
+    """"""Return true if a given number is prime, and false otherwise.
+    >>> is_prime(6)
+    False
+    >>> is_prime(101)
+    True
+    >>> is_prime(11)
+    True
+    >>> is_prime(13441"
+32,HumanEval/32,0.027849456295371056,0.027849456295371056,0.0,11,False,False,"import math
+
+
+def poly(xs: list, x: float):
+    """"""
+    Evaluates polynomial with coefficients xs at point x.
+    return xs[0] + xs[1] * x + xs[1] * x^2 + .... xs[n] * x^n
+    """"""
+    return sum([coef"
+33,HumanEval/33,0.16241195797920227,0.16241195797920227,0.0,11,False,False,"
+
+def sort_third(l: list):
+    """"""This function takes a list l and returns a list l' such that
+    l' is identical to l in the indicies that are not divisible by three, while its values at the indicie"
+34,HumanEval/34,0.9789236187934875,0.9789236187934875,0.0,11,False,False,"
+
+def unique(l: list):
+    """"""Return sorted unique elements in a list
+    >>> unique([5, 3, 5, 2, 3, 3, 9, 0, 123])
+    [0, 2, 3, 5, 9, 123]
+    """"""
+"
+35,HumanEval/35,0.9853223562240601,0.9853223562240601,0.0,11,False,False,"
+
+def max_element(l: list):
+    """"""Return maximum element in the list.
+    >>> max_element([1, 2, 3])
+    3
+    >>> max_element([5, 3, -5, 2, -3, 3, 9, 0, 123, 1, -10])
+    123
+    """"""
+"
+36,HumanEval/36,0.46828213334083557,0.46828213334083557,0.0,11,False,False,"
+
+def fizz_buzz(n: int):
+    """"""Return the number of times the digit 7 appears in integers less than n which are divisible by 11 or 13.
+    >>> fizz_buzz(50)
+    0
+    >>> fizz_buzz(78)
+    2
+    >>> "
+37,HumanEval/37,0.257179856300354,0.257179856300354,0.0,11,False,False,"
+
+def sort_even(l: list):
+    """"""This function takes a list l and returns a list l' such that
+    l' is identical to l in the odd indicies, while its values at the even indicies are equal
+    to the v"
+38,HumanEval/38,0.0036604481283575296,0.0036604481283575296,0.0,11,False,False,"
+
+def encode_cyclic(s: str):
+    """"""
+    returns encoded string by cycling groups of three characters.
+    """"""
+    # split string to groups. Each of length 3.
+    groups = [s[(3 * i):min((3 * i + 3), "
+39,HumanEval/39,0.2944384813308716,0.2944384813308716,0.0,11,False,False,"
+
+def prime_fib(n: int):
+    """"""
+    prime_fib returns n-th number that is a Fibonacci number and it's also prime.
+    >>> prime_fib(1)
+    2
+    >>> prime_fib(2)
+    3
+    >>> prime_fib(3)
+    5
+    "
+40,HumanEval/40,0.6888779401779175,0.6888779401779175,0.0,11,False,False,"
+
+def triples_sum_to_zero(l: list):
+    """"""
+    triples_sum_to_zero takes a list of integers as an input.
+    it returns True if there are three distinct elements in the list that
+    sum to zero, and"
+41,HumanEval/41,0.0031785061582922935,0.0031785061582922935,0.0,11,False,False,"
+
+def car_race_collision(n: int):
+    """"""
+    Imagine a road that's a perfectly straight infinitely long line.
+    n cars are driving left to right;  simultaneously, a different set of n cars
+    are "
+42,HumanEval/42,0.9747030138969421,0.9747030138969421,0.0,11,False,False,"
+
+def incr_list(l: list):
+    """"""Return list with elements incremented by 1.
+    >>> incr_list([1, 2, 3])
+    [2, 3, 4]
+    >>> incr_list([5, 3, 5, 2, 3, 3, 9, 0, 123])
+    [6, 4, 6, 3, 4, 4, 10, 1, 1"
+43,HumanEval/43,0.7325227856636047,0.7325227856636047,0.0,11,False,False,"
+
+def pairs_sum_to_zero(l):
+    """"""
+    pairs_sum_to_zero takes a list of integers as an input.
+    it returns True if there are two distinct elements in the list that
+    sum to zero, and False other"
+44,HumanEval/44,0.9794461727142334,0.9794461727142334,0.0,11,False,False,"
+
+def change_base(x: int, base: int):
+    """"""Change numerical base of input number x to base.
+    return string representation after the conversion.
+    base numbers are less than 10.
+    >>> change_b"
+45,HumanEval/45,0.9791449308395386,0.9791449308395386,0.0,11,False,False,"
+
+def triangle_area(a, h):
+    """"""Given length of a side and high return area for a triangle.
+    >>> triangle_area(5, 3)
+    7.5
+    """"""
+"
+46,HumanEval/46,0.042587585747241974,0.042587585747241974,0.0,11,False,False,"
+
+def fib4(n: int):
+    """"""The Fib4 number sequence is a sequence similar to the Fibbonacci sequnece that's defined as follows:
+    fib4(0) -> 0
+    fib4(1) -> 0
+    fib4(2) -> 2
+    fib4(3) -> 0
+    "
+47,HumanEval/47,0.9931538105010986,0.9931538105010986,0.0,11,False,False,"
+
+def median(l: list):
+    """"""Return median of elements in the list l.
+    >>> median([3, 1, 2, 4, 5])
+    3
+    >>> median([-10, 4, 6, 1000, 10, 20])
+    15.0
+    """"""
+"
+48,HumanEval/48,0.9665586352348328,0.9665586352348328,0.0,11,False,False,"
+
+def is_palindrome(text: str):
+    """"""
+    Checks if given string is a palindrome
+    >>> is_palindrome('')
+    True
+    >>> is_palindrome('aba')
+    True
+    >>> is_palindrome('aaaaa')
+    True
+    "
+49,HumanEval/49,0.887765109539032,0.887765109539032,0.0,11,False,False,"
+
+def modp(n: int, p: int):
+    """"""Return 2^n modulo p (be aware of numerics).
+    >>> modp(3, 5)
+    3
+    >>> modp(1101, 101)
+    2
+    >>> modp(0, 101)
+    1
+    >>> modp(3, 11)
+    8
+    >>> modp("

@@ -1,0 +1,358 @@
+problem_id,task_id,initial_score,final_score,score_delta,num_candidates,evolved_passed,direct_passed,best_prompt_preview
+50,HumanEval/50,0.011567452922463417,0.011567452922463417,0.0,11,False,False,"
+
+def encode_shift(s: str):
+    """"""
+    returns encoded string by shifting every character by 5 in the alphabet.
+    """"""
+    return """".join([chr(((ord(ch) + 5 - ord(""a"")) % 26) + ord(""a"")) for ch in s"
+51,HumanEval/51,0.5721679925918579,0.5721679925918579,0.0,11,False,False,"
+
+def remove_vowels(text):
+    """"""
+    remove_vowels is a function that takes string and returns string without vowels.
+    >>> remove_vowels('')
+    ''
+    >>> remove_vowels(""abcdef\nghijklm"")
+    'b"
+52,HumanEval/52,0.9912018775939941,0.9912018775939941,0.0,11,False,False,"
+
+def below_threshold(l: list, t: int):
+    """"""Return True if all numbers in the list l are below threshold t.
+    >>> below_threshold([1, 2, 4, 10], 100)
+    True
+    >>> below_threshold([1, 20, 4, 1"
+53,HumanEval/53,0.9689736366271973,0.9689736366271973,0.0,11,True,True,"
+
+def add(x: int, y: int):
+    """"""Add two numbers x and y
+    >>> add(2, 3)
+    5
+    >>> add(5, 7)
+    12
+    """"""
+"
+54,HumanEval/54,0.7757866978645325,0.7757866978645325,0.0,11,False,False,"
+
+def same_chars(s0: str, s1: str):
+    """"""
+    Check if two words have the same characters.
+    >>> same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc')
+    True
+    >>> same_chars('abcd', 'dddddddabc')
+   "
+55,HumanEval/55,0.8969563245773315,0.8969563245773315,0.0,11,True,True,"
+
+def fib(n: int):
+    """"""Return n-th Fibonacci number.
+    >>> fib(10)
+    55
+    >>> fib(1)
+    1
+    >>> fib(8)
+    21
+    """"""
+"
+56,HumanEval/56,0.9185371994972229,0.9185371994972229,0.0,11,True,True,"
+
+def correct_bracketing(brackets: str):
+    """""" brackets is a string of ""<"" and "">"".
+    return True if every opening bracket has a corresponding closing bracket.
+
+    >>> correct_bracketing(""<"")
+   "
+57,HumanEval/57,0.9895781874656677,0.9895781874656677,0.0,11,True,True,"
+
+def monotonic(l: list):
+    """"""Return True is list elements are monotonically increasing or decreasing.
+    >>> monotonic([1, 2, 4, 20])
+    True
+    >>> monotonic([1, 20, 4, 10])
+    False
+    >>> "
+58,HumanEval/58,0.8228227496147156,0.8228227496147156,0.0,11,True,True,"
+
+def common(l1: list, l2: list):
+    """"""Return sorted unique common elements for two lists.
+    >>> common([1, 4, 3, 34, 653, 2, 5], [5, 7, 1, 5, 9, 653, 121])
+    [1, 5, 653]
+    >>> common([5, 3, 2"
+59,HumanEval/59,0.8331148624420166,0.8331148624420166,0.0,11,False,False,"
+
+def largest_prime_factor(n: int):
+    """"""Return the largest prime factor of n. Assume n > 1 and is not a prime.
+    >>> largest_prime_factor(13195)
+    29
+    >>> largest_prime_factor(2048)
+    2
+  "
+60,HumanEval/60,0.7463045716285706,0.7463045716285706,0.0,11,True,True,"
+
+def sum_to_n(n: int):
+    """"""sum_to_n is a function that sums numbers from 1 to n.
+    >>> sum_to_n(30)
+    465
+    >>> sum_to_n(100)
+    5050
+    >>> sum_to_n(5)
+    15
+    >>> sum_to_n(10)
+    55
+"
+61,HumanEval/61,0.9341595768928528,0.9341595768928528,0.0,11,True,True,"
+
+def correct_bracketing(brackets: str):
+    """""" brackets is a string of ""("" and "")"".
+    return True if every opening bracket has a corresponding closing bracket.
+
+    >>> correct_bracketing(""("")
+   "
+62,HumanEval/62,0.8408492207527161,0.8408492207527161,0.0,11,False,False,"
+
+def derivative(xs: list):
+    """""" xs represent coefficients of a polynomial.
+    xs[0] + xs[1] * x + xs[2] * x^2 + ....
+     Return derivative of this polynomial in the same form.
+    >>> derivative"
+63,HumanEval/63,0.08915463089942932,0.08915463089942932,0.0,11,True,True,"
+
+def fibfib(n: int):
+    """"""The FibFib number sequence is a sequence similar to the Fibbonacci sequnece that's defined as follows:
+    fibfib(0) == 0
+    fibfib(1) == 0
+    fibfib(2) == 1
+    fibfib("
+64,HumanEval/64,0.09117260575294495,0.09117260575294495,0.0,11,False,False,"
+FIX = """"""
+Add more test cases.
+""""""
+
+def vowels_count(s):
+    """"""Write a function vowels_count which takes a string representing
+    a word as input and returns the number of vowels in the string.
+   "
+65,HumanEval/65,0.7341768145561218,0.7341768145561218,0.0,11,False,False,"
+def circular_shift(x, shift):
+    """"""Circular shift the digits of the integer x, shift the digits right by shift
+    and return the result as a string.
+    If shift > number of digits, return digits "
+66,HumanEval/66,0.03020109236240387,0.03020109236240387,0.0,11,True,True,"
+def digitSum(s):
+    """"""Task
+    Write a function that takes a string as input and returns the sum of the upper characters only'
+    ASCII codes.
+
+    Examples:
+        digitSum("""") => 0
+        digi"
+67,HumanEval/67,0.0017971479101106524,0.0020267225336283445,0.0002295746235176921,11,False,False,"# Approach:
+
+def fruit_distribution(s,n):
+    """"""
+    In this task, you will be given a string that represents a number of apples and oranges 
+    that are distributed in a basket of fruit this basket"
+68,HumanEval/68,0.006973057519644499,0.006973057519644499,0.0,11,False,False,"
+def pluck(arr):
+    """"""
+    ""Given an array representing a branch of a tree that has non-negative integer nodes
+    your task is to pluck one of the nodes and return it.
+    The plucked node should b"
+69,HumanEval/69,0.004217320121824741,0.006756557151675224,0.002539237029850483,11,False,False,"# Plan:
+
+def search(lst):
+    '''
+    You are given a non-empty list of positive integers. Return the greatest integer that is greater than 
+    zero, and has a frequency greater than or equal to the "
+70,HumanEval/70,0.01806670054793358,0.020100224763154984,0.002033524215221405,11,False,False,"# Plan: Do simple sort, keep track of values in the middle and sort them
+
+def strange_sort_list(lst):
+    '''
+    Given list of integers, return list in strange order.
+    Strange sorting, is when you"
+71,HumanEval/71,0.007114897482097149,0.007114897482097149,0.0,11,False,False,"
+def triangle_area(a, b, c):
+    '''
+    Given the lengths of the three sides of a triangle. Return the area of
+    the triangle rounded to 2 decimal points if the three sides form a valid triangle. 
+"
+72,HumanEval/72,0.002199894282966852,0.002199894282966852,0.0,11,True,True,"
+def will_it_fly(q,w):
+    '''
+    Write a function that returns True if the object q will fly, and False otherwise.
+    The object q will fly if it's balanced (it is a palindromic list) and the sum o"
+73,HumanEval/73,0.0065280296839773655,0.0066391839645802975,0.00011115428060293198,11,False,False,"# Approach:
+
+def smallest_change(arr):
+    """"""
+    Given an array arr of integers, find the minimum number of elements that
+    need to be changed to make the array palindromic. A palindromic array is"
+74,HumanEval/74,0.0019853124395012856,0.002163269789889455,0.0001779573503881693,11,False,False,"# Plan:
+
+def total_match(lst1, lst2):
+    '''
+    Write a function that accepts two lists of strings and returns the list that has 
+    total number of chars in the all strings of the list less than t"
+75,HumanEval/75,0.0336783304810524,0.03719398006796837,0.00351564958691597,11,False,False,"# Approach:
+
+def is_multiply_prime(a):
+    """"""Write a function that returns true if the given number is the multiplication of 3 prime numbers
+    and false otherwise.
+    Knowing that (a) is less then"
+76,HumanEval/76,0.054231394082307816,0.08989932388067245,0.03566792979836464,11,False,False,"# Plan:
+# 1
+# Application: Consider rational root theorem (see e.g.
+
+def is_simple_power(x, n):
+    """"""Your task is to write a function that returns true if a number x is a simple
+    power of n and f"
+77,HumanEval/77,0.024189719930291176,0.04875541478395462,0.024565694853663445,11,False,False,"# WARNING: explicitly answer the question asked
+
+def iscube(a):
+    '''
+    Write a function that takes an integer a and returns True 
+    if this ingeger is a cube of some integer number.
+    Note: y"
+78,HumanEval/78,0.002639136742800474,0.002639136742800474,0.0,11,False,False,"
+def hex_key(num):
+    """"""You have been tasked to write a function that receives 
+    a hexadecimal number as a string and counts the number of hexadecimal 
+    digits that are primes (prime number, o"
+79,HumanEval/79,0.03859248757362366,0.03859248757362366,0.0,11,True,True,"
+def decimal_to_binary(decimal):
+    """"""You will be given a number in decimal form and your task is to convert it to
+    binary format. The function should return a string, with each character represe"
+80,HumanEval/80,0.06543250381946564,0.06543250381946564,0.0,11,False,False,"
+def is_happy(s):
+    """"""You are given a string s.
+    Your task is to check if the string is happy or not.
+    A string is happy if its length is at least 3 and every 3 consecutive letters are distin"
+81,HumanEval/81,0.04623774439096451,0.04623774439096451,0.0,11,False,False,"
+def numerical_letter_grade(grades):
+    """"""It is the last week of the semester and the teacher has to give the grades
+    to students. The teacher has been making her own algorithm for grading.
+    T"
+82,HumanEval/82,0.40975603461265564,0.40975603461265564,0.0,11,False,False,"
+def prime_length(string):
+    """"""Write a function that takes a string and returns True if the string
+    length is a prime number or False otherwise
+    Examples
+    prime_length('Hello') == True
+   "
+83,HumanEval/83,0.007073139771819115,0.007073139771819115,0.0,11,False,False,"
+def starts_one_ends(n):
+    """"""
+    Given a positive integer n, return the count of the numbers of n-digit
+    positive integers that start or end with 1.
+    """"""
+"
+84,HumanEval/84,0.013049568049609661,0.013049568049609661,0.0,11,False,False,"
+def solve(N):
+    """"""Given a positive integer N, return the total sum of its digits in binary.
+    
+    Example
+        For N = 1000, the sum of digits will be 1 the output should be ""1"".
+        For"
+85,HumanEval/85,0.1193268671631813,0.12968558073043823,0.010358713567256927,11,False,False,"# Plan:
+
+def add(lst):
+    """"""Given a non-empty list of integers lst. add the even elements that are at odd indices..
+
+
+    Examples:
+        add([4, 2, 6, 7]) ==> 2 
+    """"""
+"
+86,HumanEval/86,0.004919078666716814,0.007009378168731928,0.002090299502015114,11,False,False,"# Open for ideas
+
+def anti_shuffle(s):
+    """"""
+    Write a function that takes a string and returns an ordered version of it.
+    Ordered version of string, is a string where all words (separated by s"
+87,HumanEval/87,0.009559936821460724,0.010346806608140469,0.0007868697866797447,11,False,False,"# Check for empty list, raise ValueError
+
+def get_row(lst, x):
+    """"""
+    You are given a 2 dimensional data, as a nested lists,
+    which is similar to matrix, however, unlike matrices,
+    each row"
+88,HumanEval/88,0.013350159861147404,0.01598312519490719,0.0026329653337597847,11,False,False,"# Plan: Using
+
+def sort_array(array):
+    """"""
+    Given an array of non-negative integers, return a copy of the given array after sorting,
+    you will sort the given array in ascending order if the s"
+89,HumanEval/89,0.09414798021316528,0.099981889128685,0.005833908915519714,11,True,True,"# Morse Code... much messier
+
+def encrypt(s):
+    """"""Create a function encrypt that takes a string as an argument and
+    returns a string encrypted with the alphabet being rotated. 
+    The alphabet "
+90,HumanEval/90,0.05703809857368469,0.07310668379068375,0.016068585216999054,11,False,False,"# Plan:
+#
+
+def next_smallest(lst):
+    """"""
+    You are given a list of integers.
+    Write a function next_smallest() that returns the 2nd smallest element of the list.
+    Return None if there is no "
+91,HumanEval/91,0.12670312821865082,0.12670312821865082,0.0,11,False,False,"
+def is_bored(S):
+    """"""
+    You'll be given a string of words, and your task is to count the number
+    of boredoms. A boredom is a sentence that starts with the word ""I"".
+    Sentences are delimite"
+92,HumanEval/92,0.003794437739998102,0.004306589253246784,0.000512151513248682,11,False,False,"# Plan: Convert
+
+def any_int(x, y, z):
+    '''
+    Create a function that takes 3 numbers.
+    Returns true if one of the numbers is equal to the sum of the other two, and all numbers are integers.
+  "
+93,HumanEval/93,0.1030227467417717,0.15970422327518463,0.05668147653341293,11,False,False,"# Integration test: assert
+
+def encode(message):
+    """"""
+    Write a function that takes a message, and encodes in such a 
+    way that it swaps case of all letters, replaces all vowels in 
+    the me"
+94,HumanEval/94,0.014978663064539433,0.014978663064539433,0.0,11,True,True,"
+
+def skjkasdkd(lst):
+    """"""You are given a list of integers.
+    You need to find the largest prime value and return the sum of its digits.
+
+    Examples:
+    For lst = [0,3,2,1,3,5,7,4,5,5,5,2,181,"
+95,HumanEval/95,0.05158954858779907,0.05158954858779907,0.0,11,False,False,"
+def check_dict_case(dict):
+    """"""
+    Given a dictionary, return True if all keys are strings in lower 
+    case or all keys are strings in upper case, else return False.
+    The function should ret"
+96,HumanEval/96,0.01617789827287197,0.019369814544916153,0.003191916272044182,11,False,False,"# Optimise: initially get a list of single prime-number words i.e. is_prime() wrapper logging def,
+
+def count_up_to(n):
+    """"""Implement a function that takes an non-negative integer and returns an ar"
+97,HumanEval/97,0.24907419085502625,0.31393104791641235,0.06485685706138611,11,True,True,"# Rather being generic, we can direct the BA on
+
+def multiply(a, b):
+    """"""Complete the function that takes two integers and returns 
+    the product of their unit digits.
+    Assume the input is alw"
+98,HumanEval/98,0.10927281528711319,0.10927281528711319,0.0,11,True,True,"
+def count_upper(s):
+    """"""
+    Given a string s, count the number of uppercase vowels in even indices.
+    
+    For example:
+    count_upper('aBCdEf') returns 1
+    count_upper('abcdefg') returns 0
+"
+99,HumanEval/99,0.0056683896109461784,0.005898953881114721,0.00023056427016854286,11,False,False,"# Plan:
+# 1
+
+def closest_integer(value):
+    '''
+    Create a function that takes a value (string) representing a number
+    and returns the closest integer to it. If the number is equidistant
+    fro"

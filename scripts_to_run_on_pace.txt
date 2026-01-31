@@ -1,0 +1,17 @@
+# 1. Load the Module
+module load anaconda3/2022.05.0.1
+
+# 2. Activate the Environment
+conda activate ~/scratch/codellama_env
+
+# 3. Restore Storage Variables (CRITICAL)
+# Without this, Hugging Face will try to download 13GB to your tiny home folder and crash.
+export HF_HOME=~/scratch/huggingface
+export TORCH_HOME=~/scratch/torch
+
+# 4. Go to your project
+cd ~/DL_Project_2025
+
+salloc -N1 -t5:00:00 --gres=gpu:A100:1 --mem=64G
+
+scp -r rghoshal3@login-ice.pace.gatech.edu:/home/hice1/rghoshal3/scratch/DL_Project_2025/results ./DL_Project_2025/new_results

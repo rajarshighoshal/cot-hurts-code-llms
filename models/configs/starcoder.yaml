@@ -1,0 +1,12 @@
+starcoder:
+  tokenizer:
+    padding: true
+    truncation: true
+    return_tensors: 'pt'
+    max_length: 2048
+  
+  generate:
+    max_new_tokens: 256
+    temperature: 0.2
+    do_sample: true
+    pad_token_id: 0

@@ -1,0 +1,10 @@
+codet5:
+  tokenizer:
+    padding: true
+    truncation: true
+    return_tensors: 'pt'
+
+  generate:
+    max_length: 64
+    num_beams: 1
+    do_sample: false

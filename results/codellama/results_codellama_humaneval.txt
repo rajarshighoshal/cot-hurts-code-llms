@@ -1,0 +1,21 @@
+======================================
+Model: codellama/CodeLlama-7b-hf
+Generation Config:
+  max_new_tokens: 512
+  do_sample: True
+  temperature: 0.8
+  num_return_sequences: 5
+  top_p: 0.95
+  early_stopping: True
+  max_time: 10
+  return_dict_in_generate: True
+  output_scores: False
+  output_hidden_states: False
+  output_attentions: False
+
+Metrics:
+  pass@1: 0.3487804878048781
+  pass@5: 0.8658536585365854
+  BLEU Score: 0.11681150506893989
+======================================
+
