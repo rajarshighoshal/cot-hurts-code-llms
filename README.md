@@ -1,6 +1,5 @@
 # Don't Make LLMs Overthink: Mechanistic Interpretability for Code Generation
 
-**CS 7643 Deep Learning - Fall 2024**  
 Rajarshi Ghoshal, Salma E. Abdelhalim, Debadri Basak, Pratibha K. Arora  
 Georgia Institute of Technology
 
